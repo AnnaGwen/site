@@ -1,7 +1,7 @@
-title: "Your Name"
+title: "Anna Hughes"
 description: "Personal website, blog, and library."
-url: "https://yourdomain.com"   # Replace with your custom domain
-baseurl: ""
+url: "https://annagwen.github.io/"   # Replace with your custom domain
+baseurl: "/site"
 
 markdown: kramdown
 permalink: /blog/:year/:month/:day/:title/

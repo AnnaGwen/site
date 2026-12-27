@@ -67,7 +67,6 @@ title: Home
 <div class="hero-center">
   <p class="hero-tagline">ocean conservation || former astrophysicist</p>
   <nav class="hero-nav" aria-label="Home navigation">
-    <a href="{{ '/' | relative_url }}">home</a>
     <a href="{{ '/about/' | relative_url }}">about</a>
     <a href="{{ '/blog/' | relative_url }}">blog</a>
     <a href="{{ '/library/' | relative_url }}">library</a>

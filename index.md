@@ -5,13 +5,13 @@ title: Home
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;700&display=swap" rel="stylesheet">
 
 <style>
   body {
     background: linear-gradient(180deg, #e6e0f8 0%, #f3effc 45%, #ffffff 100%);
     background-attachment: fixed;
-    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+    font-family: "Lora", Georgia, serif;
     min-height: 100vh;
   }
 

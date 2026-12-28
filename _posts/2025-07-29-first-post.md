@@ -109,7 +109,76 @@ The underlying subjects in my journey - stellar astrophysics, quantum computing,
 	The job market in tech was tough when I came in, and it’s worse now. I really sympathise with the academics struggling to break into industry today. If you’re reading this, I imagine that’s you, and you’re here because you’re hoping I can help. I wrote this because I want to. The things listed below are what helped me and/or people I know in a similar position the most. I hope some of them are useful to you.
 
 
-# My Advice
+## My Advice
+
+1. **You already have most of the base skills you’ll need, but you should fill in gaps in your knowledge.**
+
+   When I first started thinking about industry, data science and machine learning were the most obvious options (and most of my advice here is tailored to them). While I was very familiar with statistics, had modelled stellar activity, and had done basic machine learning, there were still a lot of gaps in what I knew. I supplemented this by following online tutorials and taking a free course.
+
+   I used Kaggle and TowardsDataScience for tutorials/basic info. The exact course I took is probably outdated; it was Andrew Ng’s free machine learning course, but I recommend finding another similar updated course. I know that MIT has a free one.
+
+2. **Be open to a range of roles, titles, and industries.**
+
+   There was a bit of a data science boom a handful of years ago where data scientists were in high demand, but a lot of that has cooled down as places realise what they actually need is the data itself. Data and software engineer roles seem to be in higher demand lately, and you may want to consider these as well.
+
+   If you have a ‘dream’ industry or field, like I did with conservation and climate work, be open to taking a different industry role first. This isn’t like academia; you aren’t constrained to your field once you start there. If you get an offer, even if it isn’t exactly what you wanted, keep in mind that you can gain some good experience and then move where you want to be in your next role or the one after that. You can move around a lot, and the more experience you get the more flexibility you’ll have.
+
+3. **Tailor your resume but don’t spend forever on it.**
+
+   One simple thing I did was create a few resumes tailored to the genre of role, each focusing on the aspects of my experience that best matched that genre, and likewise with cover letters. For example, in the first steps of my journey when I worked in quantum computing, I made resumes that emphasised my physics background. However, when I was applying to conservation roles, I stressed the applications of my work and my personal experience with climate organising in my community.
+
+   There are tools you can use like Canva to make aesthetic and creative resumes, and I highly discourage using them. Many companies use automated software to ingest resumes, and if your resume format is non-standard, it may get thrown out. There are some apps you can find online that will rate the “readability” of your resume and give you suggestions on how to improve. They can be helpful, but I recommend removing your personal information from your resume before uploading.
+
+   I didn’t do this next one myself and don’t necessarily condone it, but the job market is a jungle and people are desperate. A lot of places get a flood of resumes and use LLMs instead of an actual person who can pick up on nuance to sort through them.
+
+   I know that some people are putting their resume and the job posting into an LLM. They’ll ask the LLM to reframe their resume so that they are a good fit for the role. Again, I didn’t do this so can’t speak to its effectiveness, but if you do decide to try it, double and triple check the modified resume to make sure the model didn’t make things up.
+
+<div style="display: flex; gap: 1.5rem; align-items: flex-start; flex-wrap: wrap; margin: 1rem 0;">
+  <div style="flex: 1 1 360px; min-width: 0;" markdown="1">
+4. **Practice interview questions.**
+
+   You are an expert on yourself and your experience. However, when you’re put on the spot sometimes it’s difficult to make a connection between the question and your experience. Take time to go over common interview questions, and how you might draw on your experience to answer them. This really helped me. I remember some interviews where they asked about something specific like a how I've moved beyond a problem I was unable to make progress on, and I could not think of a single experience I’ve had in my entire life. Afterwards, like 300 different examples popped into my head. When I practiced talking about those examples, I was ready to sound like a competent normal person the next time I was asked about it.
+  </div>
+  <div style="flex: 0 0 220px;">
+    <img src="{{ '/assets/images/blog/leaving_academia/frog_mirror.jpg' | relative_url }}" alt="Frog practicing interview questions" style="width: 100%; height: auto; border-radius: 4px;">
+  </div>
+</div>
+
+5. **Honestly, use flash cards.**
+
+   This one is in the same vein as the last one. You can be super familiar with a concept, just as you are super familiar with your experience, but putting it in succinct interview speak is hard. If you asked me to explain backpropagation from scratch 2 years ago I would've exploded. Have a good, concise answer to common concepts in ML.
+
+6. **Practice Live Coding**
+
+   Live coding is a nightmare, and in my experience most places know this and won’t ask you to do it. However, I have had to do it a handful of times :(. Unless you have extensive experience backwards ordering the first 18 prime numbers or whatever, you’ll want to practice with something like leetcode. It is a completely different skillset from what you’ll be doing on the job, and most interviewers who do this just want to make sure you can actually code. It can feel debasing, but you gotta do what you gotta do.
+
+7. **Get caught up on Python and SQL.**
+
+   Thankfully I used python throughout my PhD, but I did need to learn SQL on the fly. Python is the most frequently used language in most roles that I’ve seen, although occasionally R shows up as well. I’m of the once-you-know-one-you-pretty-much-know-all mindset to common coding languages, but if you aren’t familiar with Python definitely take the time to familiarise yourself as much as you can. I’d also recommend reading up on distributing computing if you don’t have any experience with it, and maybe do a trial with AWS or Google Cloud so you really know what you’re doing.
+
+8. **Talk yourself up.**
+
+   People coming out of academia tend to downplay their achievements, but this is not the standard in industry. If you say you’re an imposter they’ll believe you.
+
+9. **Network.**
+
+   Try to find events, virtual or in-person, where you can meet people working in industry. A lot of cities have tech meetup groups that meet regularly, and conferences will typically have job fairs or similar.
+
+   If you’re focused on finding a job that aligns with a specific field (like myself with conservation and climate work), specifically seek out that community in your city. Whether it actually helps you land that role directly, it deepens your connection to your mission.
+
+10. **If you’re not getting any bites, have projects you can showcase.**
+
+    This wasn’t the case when I was entering, but the tech landscape has changed significantly since then. Having a concrete project you can point to may be able to help you land an interview, and actively working on it will help you out with getting experience. If you have some code from your PhD, I recommend cleaning it up and refactoring (if necessary), and making it available on GitHub. Just remember to put a link or QR code for your GitHub on your resume!
+
+11. **Check on a number of job boards, not just LinkedIn.**
+
+    LinkedIn is the primary one I see tech jobs posted on, but other boards like Indeed or Ziprecruiter can be useful as well (I don’t recommend paying for one though!). Many fields will also have job boards specific to that field, so it’s a good idea to seek those out as well.
+
+### Bonus
+
+12. **A bootcamp doesn't guarantee a job**
+
+    I’ve heard conflicting things about them and I definitely wouldn’t recommend them as a launch point. They can be VERY expensive for little gain, so I would encourage taking a free course if possible like I did if you want to learn the basics.
 
   
 </div>

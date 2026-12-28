@@ -168,9 +168,10 @@ The job market in tech was tough when I came in, and it’s worse now. I really 
 
 6. **Practice Live Coding**
 
-<img src="{{ '/assets/images/blog/leaving_academia/code_snippet.png' | relative_url }}" alt="Nonsense python code" style="float: right; width: 220px; max-width: 45%; margin: 0.25rem 0 1rem 1.25rem; border-radius: 4px;">
+   <p><img src="{{ '/assets/images/blog/leaving_academia/code_snippet.png' | relative_url }}" alt="Nonsense python code" class="post-wrap-img">Live coding is a nightmare, and in my experience most places know this and won’t ask you to do it. However, I have had to do it a handful of times :(. Unless you have extensive experience backwards ordering the first 18 prime numbers or whatever, you’ll want to practice with something like leetcode. It is a completely different skillset from what you’ll be doing on the job, and most interviewers who do this just want to make sure you can actually code. It can feel debasing, but you gotta do what you gotta do.</p>
 
-   Live coding is a nightmare, and in my experience most places know this and won’t ask you to do it. However, I have had to do it a handful of times :(. Unless you have extensive experience backwards ordering the first 18 prime numbers or whatever, you’ll want to practice with something like leetcode. It is a completely different skillset from what you’ll be doing on the job, and most interviewers who do this just want to make sure you can actually code. It can feel debasing, but you gotta do what you gotta do.
+   <div style="clear: both;"></div>
+
 
 8. **Get caught up on Python and SQL.**
 
@@ -178,22 +179,24 @@ The job market in tech was tough when I came in, and it’s worse now. I really 
 
 9. **Talk yourself up.**
 
-<img src="{{ '/assets/images/blog/leaving_academia/obama.jpg' | relative_url }}" alt="Obama hanging a medal on another Obama's neck" style="float: right; width: 220px; max-width: 45%; margin: 0.25rem 0 1rem 1.25rem; border-radius: 4px;">
+   <p><img src="{{ '/assets/images/blog/leaving_academia/obama.jpg' | relative_url }}" alt="Obama hanging a medal on another Obama's neck" class="post-wrap-img">In general, people in academia tend to downplay their achievements, but this is not the standard in industry. If you say you’re an imposter they’ll believe you.
+</p>
 
-   People coming out of academia tend to downplay their achievements, but this is not the standard in industry. If you say you’re an imposter they’ll believe you.
+   <div style="clear: both;"></div>
 
 10. **Network.**
 
-   Try to find events, virtual or in-person, where you can meet people working in industry. A lot of cities have tech meetup groups that meet regularly, and conferences will typically have job fairs or similar.
+Try to find events, virtual or in-person, where you can meet people working in industry. A lot of cities have tech meetup groups that meet regularly, and conferences will typically have job fairs or similar.
 
    If you’re focused on finding a job that aligns with a specific field (like myself with conservation and climate work), specifically seek out that community in your city. Whether it actually helps you land that role directly, it deepens your connection to your mission.
 
 11. **If you’re not getting any bites, have projects you can showcase.**
 
-<img src="{{ '/assets/images/blog/leaving_academia/depressed_phd.png' | relative_url }}" alt="Depressed Ben Wyatt holding up a thesis" style="float: right; width: 220px; max-width: 45%; margin: 0.25rem 0 1rem 1.25rem; border-radius: 4px;">
+   <p><img src="{{ '/assets/images/blog/leaving_academia/depressed_phd.png' | relative_url }}" alt="Depressed Ben Wyatt holding up a thesis" class="post-wrap-img">    This wasn’t the case when I was entering, but the tech landscape has changed significantly since then. Having a concrete project you can point to may be able to help you land an interview, and actively working on it will help you out with getting experience. If you have some code from your PhD, I recommend cleaning it up and refactoring (if necessary), and making it available on GitHub. Just remember to put a link or QR code for your GitHub on your resume!
+</p>
 
+   <div style="clear: both;"></div>
 
-    This wasn’t the case when I was entering, but the tech landscape has changed significantly since then. Having a concrete project you can point to may be able to help you land an interview, and actively working on it will help you out with getting experience. If you have some code from your PhD, I recommend cleaning it up and refactoring (if necessary), and making it available on GitHub. Just remember to put a link or QR code for your GitHub on your resume!
 
 13. **Check on a number of job boards, not just LinkedIn.**
 
@@ -203,7 +206,11 @@ The job market in tech was tough when I came in, and it’s worse now. I really 
 
 12. **A bootcamp doesn't guarantee a job**
 
-<img src="{{ '/assets/images/blog/leaving_academia/cadet_kelly.jpg' | relative_url }}" alt="Cadet Kelly" style="float: right; width: 220px; max-width: 45%; margin: 0.25rem 0 1rem 1.25rem; border-radius: 4px;">
+   <p><img src="{{ '/assets/images/blog/leaving_academia/cadet_kelly.jpg' | relative_url }}" alt="Cadet Kelly" class="post-wrap-img">I’ve heard conflicting things about them and I definitely wouldn’t recommend them as a launch point. They can be VERY expensive for little gain, so I would encourage taking a free course if possible like I did if you want to learn the basics.
+
+</p>
+
+   <div style="clear: both;"></div>
 
     I’ve heard conflicting things about them and I definitely wouldn’t recommend them as a launch point. They can be VERY expensive for little gain, so I would encourage taking a free course if possible like I did if you want to learn the basics.
 

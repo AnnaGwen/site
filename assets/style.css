@@ -5,13 +5,13 @@ body.post-page {
   background-color: #ffffff;
   background-image:
     linear-gradient(180deg, rgba(255, 255, 255, 0.80) 0%, rgba(255, 255, 255, 0.92) 100%),
-    url("images/waves.jpg");
+    url("../images/waves.jpg");
   background-size: cover;
   background-position: center;
   background-attachment: scroll;
   background-repeat: no-repeat;
   font-family: "Lora", Georgia, serif;
-  font-size: 0.9375rem; /* ~15px, slightly smaller than default */
+  font-size: 0.9375rem; /* ~15px */
   color: #374151;
   line-height: 1.65;
 }
@@ -28,14 +28,14 @@ body.post-page a:hover {
 }
 
 .post-container {
-  max-width: 740px;
-  margin: 0;
-  padding: 2.5rem 2rem 3.5rem 3.5rem;
-  text-align: left;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+  text-align: center;
 }
 
 .post-container h1 {
-  margin: 0 0 0.3rem;
+  margin: 0 0 0.35rem;
   font-size: 1.75rem;
   font-weight: 500;
   line-height: 1.25;
@@ -50,7 +50,7 @@ body.post-page a:hover {
 }
 
 .post-date {
-  margin: 0 0 1.75rem;
+  margin: 0 0 2rem;
   font-size: 0.78rem;
   color: #6b7280;
 }
@@ -63,6 +63,6 @@ body.post-page a:hover {
 
 @media (max-width: 768px) {
   .post-container {
-    padding: 2rem 1.25rem 3rem;
+    padding: 2.25rem 1.25rem 3rem;
   }
 }

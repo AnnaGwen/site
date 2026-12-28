@@ -27,6 +27,10 @@ date: 2025-07-09
     line-height: 1.65;
   }
 
+html, body {
+    overflow-x: hidden;
+  }
+
   a {
     color: #4c1d95;
     text-decoration: none;
@@ -106,10 +110,10 @@ Landing my first few jobs in industry startups was relatively easy (though the j
 
 The underlying subjects in my journey - stellar astrophysics, quantum computing, climate law and practices, ocean conservation - are all very different. But the skillset is similar. It isn’t a big leap from coding up stellar models to coding up quantum machine learning models to coding up regular machine learning models. Really a fairly straight trajectory.
 
-	The job market in tech was tough when I came in, and it’s worse now. I really sympathise with the academics struggling to break into industry today. If you’re reading this, I imagine that’s you, and you’re here because you’re hoping I can help. I wrote this because I want to. The things listed below are what helped me and/or people I know in a similar position the most. I hope some of them are useful to you.
+The job market in tech was tough when I came in, and it’s worse now. I really sympathise with the academics struggling to break into industry today. If you’re reading this, I imagine that’s you, and you’re here because you’re hoping I can help. I wrote this because I want to. The things listed below are what helped me and/or people I know in a similar position the most. I hope some of them are useful to you.
 
 
-## My Advice
+# My Advice
 
 1. **You already have most of the base skills you’ll need, but you should fill in gaps in your knowledge.**
 

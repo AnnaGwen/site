@@ -54,7 +54,7 @@ title: Home
   .hero-nav a {
     color: #374151;
     text-decoration: none;
-    font-size: 0.875rem;
+    font-size: 0.5rem;
   }
 
   .hero-nav a:hover {

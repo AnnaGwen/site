@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Leaving Academia"
-tagline: "Finding my footing off-campus"
+tagline: "How I found my footing off-campus and you can too."
 date: 2025-07-09
 ---
 
@@ -86,6 +86,30 @@ date: 2025-07-09
 <p class="post-tagline">{{ page.tagline }}</p>
 <p class="post-date">{{ page.date | date: "%B %-d, %Y" }}</p>
 
-This is your first blog post. Write in normal Markdown—headings, lists, links, and code blocks all work out of the box.
+**NOTE: I wrote this prior to the rapid expansion of AI in tech. Some of the advice, particularly in regards to live-coding, may no longer be relevant for many positions.**
 
+I’ve been threatening to do a blog like this for a long time, but I kept putting it off. I think this was because I was never quite where I wanted to be in my work, so I wasn't ready to share a journey that felt incomplete. But now I'm where I want to be and ready to publicly(ish) share how I got here.
+
+# My Experience
+
+Sometimes your life only makes sense if you're the one living it. When I talk about working in ocean conservation, people sometimes assume I'm a marine biologist or have a similar background. While that would be very cool, I am not a marine biologist. I'm a former astrophysicist. I worked in quantum computing for a few years, and now I've made my way into the conservation world. I know exactly how disjointed it sounds. But it really is a fairly straight trajectory, and this sort of thing is not uncommon for former academics.
+
+As an undergrad deciding on grad school, I was under the impression there was reasonable demand for astrophysicists in this world. I thought the degree itself was the hard part, and the rest would fall into place. By the end of my PhD, I understood this was not true; only a shrinking minority of PhD students and postdocs trickle into the occasional open faculty and research positions. I realised that, unless I lowered my standards a whole awful lot, astrophysics would just be a part of a longer journey for me. So when it was time to defend my thesis, I came to the fork in the road that most academics do. I sort-of wanted to stay in academia, but I didn't want to compromise on location or having a livable salary for the first time in my life. This made the sparse roles available much sparser. I applied to maybe 6 postdocs in places like Scotland where I could really see living, but ultimately nothing panned out. When the last one slipped from my fingers I gave myself a day or two to lament the loss of a romanticised future at a snowy observatory I’d cooked up for myself at age 19. Then I refocused. I would rather move on than live in a place I hated getting paid barely enough to keep going.
+
+My PhD research was on angry little stars called M dwarfs. I was particularly interested in the impacts their volatile activity has on the planets around them, and the ability of those planets to develop/sustain the right conditions for life. tl;dr on my thesis, a lot of these planets are cooked. I doubt we're alone, but I do think it's a lonely universe where the delicate conditions needed for life are very rare. I was spending so much of my time thinking and writing about this, while watching the worsening wildfires and biodiversity collapse on our own planet. I couldn't (can't) stop thinking about how incredibly lucky we are to have the planet we do. I realised I would like to do something to help protect it, even if it couldn't be my first step out of my PhD. And of course it wasn't.
+
+So why start with quantum computing? I'd like to give you a cute little story about how much thought I put into it. But really the role just kind of fell into my lap the week I graduated. I worked out my interest in the field later. Quantum computers have gone through periods of hype, and they were at a peak at the time. I think the hype has calmed, because once again we are 6 years beyond the last wave of quantum startups claiming we're 5 years away from quantum supremacy. I knew the field was saturated with grift, but there is also genuine promise and incredible work being done with quantum computers. I was excited by the possibility that they could radically reduce the power needed for advanced computation. Energy-intensive gen AI could cut down its footprint, and I was into that. However, progress in quantum computing is slow and they are far from delivering on that hope. And for my work they were essentially unusable.
+
+If you don't know what a quantum computer is, it’s like a regular computer but worse. That’s an unfair characterisation, but for the machine learning work I was doing, not untrue. Mostly I ended up working with classical computers because quantum computers just couldn’t do the things I needed them to do. So, really, I would say my time with quantum algorithms was really just me being a regular machine learning scientist.
+
+Landing my first few jobs in industry startups was relatively easy (though the jobs themselves were very much not). Making it into the conservation space was harder. I spent forever applying, interviewing, writing cold emails, talking to whoever I could, and fastidiously checking climate job boards before I broke in. I spent some time working with a pre-funding stage climate startup; however, while I’m not easily motivated by lining my pockets, I can only go so long without a paycheck. After all this effort, things worked out well for me and I very happily arrived where I am today at a nonprofit. I am doing work that makes me hopeful.
+
+The underlying subjects in my journey - stellar astrophysics, quantum computing, climate law and practices, ocean conservation - are all very different. But the skillset is similar. It isn’t a big leap from coding up stellar models to coding up quantum machine learning models to coding up regular machine learning models. Really a fairly straight trajectory.
+
+	The job market in tech was tough when I came in, and it’s worse now. I really sympathise with the academics struggling to break into industry today. If you’re reading this, I imagine that’s you, and you’re here because you’re hoping I can help. I wrote this because I want to. The things listed below are what helped me and/or people I know in a similar position the most. I hope some of them are useful to you.
+
+
+# My Advice
+
+  
 </div>

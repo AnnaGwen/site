@@ -10,6 +10,10 @@ date: 2025-07-09
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 
 <style>
+  html, body {
+    overflow-x: hidden;
+  }
+
   body {
     margin: 0;
     min-height: 100vh;
@@ -25,28 +29,6 @@ date: 2025-07-09
     font-size: 0.9375rem; /* ~15px */
     color: #374151;
     line-height: 1.65;
-    .post-wrap-img {
-    float: right;
-    width: 300px;
-    max-width: 45%;
-    margin: 0.25rem 0 1rem 1.25rem;
-    border-radius: 4px;
-    height: auto;
-  }
-
-  @media (max-width: 600px) {
-    .post-wrap-img {
-      float: none;
-      display: block;
-      width: 100%;
-      max-width: 100%;
-      margin: 0 0 1rem 0;
-    }
-  }
-  }
-
-html, body {
-    overflow-x: hidden;
   }
 
   a {
@@ -64,7 +46,7 @@ html, body {
     max-width: 820px;
     margin: 0 auto;
     padding: 3rem 1.25rem 4rem;
-    text-align: center;
+    text-align: left;
   }
 
   .post-container h1 {
@@ -92,6 +74,31 @@ html, body {
   .post-container ul,
   .post-container ol {
     font-size: 0.9375rem;
+  }
+
+  .post-wrap-img {
+    float: right;
+    width: 300px;
+    max-width: 45%;
+    margin: 0.25rem 0 1rem 1.25rem;
+    border-radius: 4px;
+    height: auto;
+  }
+
+  .post-wrap-img--lg {
+    width: 440px;
+    max-width: 58%;
+  }
+
+  @media (max-width: 600px) {
+    .post-wrap-img,
+    .post-wrap-img--lg {
+      float: none;
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      margin: 0 0 1rem 0;
+    }
   }
 
   @media (max-width: 768px) {
@@ -179,8 +186,7 @@ The job market in tech was tough when I came in, and it’s worse now. I really 
 
 9. **Talk yourself up.**
 
-   <p><img src="{{ '/assets/images/blog/leaving_academia/obama.jpg' | relative_url }}" alt="Obama hanging a medal on another Obama's neck" class="post-wrap-img">In general, people in academia tend to downplay their achievements, but this is not the standard in industry. If you say you’re an imposter they’ll believe you.
-</p>
+   <p><img src="{{ '/assets/images/blog/leaving_academia/obama.jpg' | relative_url }}" alt="Obama hanging a medal on another Obama's neck" class="post-wrap-img">In general, people in academia tend to downplay their achievements, but this is not the standard in industry. If you say you’re an imposter they’ll believe you.</p>
 
    <div style="clear: both;"></div>
 
@@ -206,13 +212,9 @@ Try to find events, virtual or in-person, where you can meet people working in i
 
 12. **A bootcamp doesn't guarantee a job**
 
-   <p><img src="{{ '/assets/images/blog/leaving_academia/cadet_kelly.jpg' | relative_url }}" alt="Cadet Kelly" class="post-wrap-img">I’ve heard conflicting things about them and I definitely wouldn’t recommend them as a launch point. They can be VERY expensive for little gain, so I would encourage taking a free course if possible like I did if you want to learn the basics.
-
-</p>
+   <p><img src="{{ '/assets/images/blog/leaving_academia/cadet_kelly.jpg' | relative_url }}" alt="Cadet Kelly" class="post-wrap-img">I’ve heard conflicting things about them and I definitely wouldn’t recommend them as a launch point. They can be VERY expensive for little gain, so I would encourage taking a free course if possible like I did if you want to learn the basics.</p>
 
    <div style="clear: both;"></div>
-
-    I’ve heard conflicting things about them and I definitely wouldn’t recommend them as a launch point. They can be VERY expensive for little gain, so I would encourage taking a free course if possible like I did if you want to learn the basics.
 
   
 </div>

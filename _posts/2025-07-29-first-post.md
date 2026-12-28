@@ -149,33 +149,42 @@ The job market in tech was tough when I came in, and it’s worse now. I really 
 
 6. **Practice Live Coding**
 
+<img src="{{ '/assets/images/blog/leaving_academia/code_snippet.png' | relative_url }}" alt="Nonsense python code" style="float: right; width: 220px; max-width: 45%; margin: 0.25rem 0 1rem 1.25rem; border-radius: 4px;">
+
    Live coding is a nightmare, and in my experience most places know this and won’t ask you to do it. However, I have had to do it a handful of times :(. Unless you have extensive experience backwards ordering the first 18 prime numbers or whatever, you’ll want to practice with something like leetcode. It is a completely different skillset from what you’ll be doing on the job, and most interviewers who do this just want to make sure you can actually code. It can feel debasing, but you gotta do what you gotta do.
 
-7. **Get caught up on Python and SQL.**
+8. **Get caught up on Python and SQL.**
 
    Thankfully I used python throughout my PhD, but I did need to learn SQL on the fly. Python is the most frequently used language in most roles that I’ve seen, although occasionally R shows up as well. I’m of the once-you-know-one-you-pretty-much-know-all mindset to common coding languages, but if you aren’t familiar with Python definitely take the time to familiarise yourself as much as you can. I’d also recommend reading up on distributing computing if you don’t have any experience with it, and maybe do a trial with AWS or Google Cloud so you really know what you’re doing.
 
-8. **Talk yourself up.**
+9. **Talk yourself up.**
+
+<img src="{{ '/assets/images/blog/leaving_academia/obama.jpg' | relative_url }}" alt="Obama hanging a medal on another Obama's neck" style="float: right; width: 220px; max-width: 45%; margin: 0.25rem 0 1rem 1.25rem; border-radius: 4px;">
 
    People coming out of academia tend to downplay their achievements, but this is not the standard in industry. If you say you’re an imposter they’ll believe you.
 
-9. **Network.**
+10. **Network.**
 
    Try to find events, virtual or in-person, where you can meet people working in industry. A lot of cities have tech meetup groups that meet regularly, and conferences will typically have job fairs or similar.
 
    If you’re focused on finding a job that aligns with a specific field (like myself with conservation and climate work), specifically seek out that community in your city. Whether it actually helps you land that role directly, it deepens your connection to your mission.
 
-10. **If you’re not getting any bites, have projects you can showcase.**
+11. **If you’re not getting any bites, have projects you can showcase.**
+
+<img src="{{ '/assets/images/blog/leaving_academia/depressed_phd.png' | relative_url }}" alt="Depressed Ben Wyatt holding up a thesis" style="float: right; width: 220px; max-width: 45%; margin: 0.25rem 0 1rem 1.25rem; border-radius: 4px;">
+
 
     This wasn’t the case when I was entering, but the tech landscape has changed significantly since then. Having a concrete project you can point to may be able to help you land an interview, and actively working on it will help you out with getting experience. If you have some code from your PhD, I recommend cleaning it up and refactoring (if necessary), and making it available on GitHub. Just remember to put a link or QR code for your GitHub on your resume!
 
-11. **Check on a number of job boards, not just LinkedIn.**
+13. **Check on a number of job boards, not just LinkedIn.**
 
     LinkedIn is the primary one I see tech jobs posted on, but other boards like Indeed or Ziprecruiter can be useful as well (I don’t recommend paying for one though!). Many fields will also have job boards specific to that field, so it’s a good idea to seek those out as well.
 
 ### Bonus
 
 12. **A bootcamp doesn't guarantee a job**
+
+<img src="{{ '/assets/images/blog/leaving_academia/cadet_kelly.jpg' | relative_url }}" alt="Cadet Kelly" style="float: right; width: 220px; max-width: 45%; margin: 0.25rem 0 1rem 1.25rem; border-radius: 4px;">
 
     I’ve heard conflicting things about them and I definitely wouldn’t recommend them as a launch point. They can be VERY expensive for little gain, so I would encourage taking a free course if possible like I did if you want to learn the basics.
 

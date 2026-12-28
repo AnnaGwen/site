@@ -27,6 +27,28 @@
     header .nav-links a {
       text-decoration: none;
     }
+
+    /* Keep all page content left-aligned in a comfortable centered column */
+    main.container,
+    footer.container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.75rem;
+      text-align: left;
+    }
+
+    main.container .post-container {
+      max-width: none;
+      margin: 0;
+      padding: 0;
+      text-align: left;
+    }
+
+    footer.container {
+      padding-top: 1rem;
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
   </style>
 </head>
 <body class="{% if page.url == '/' %}home-page{% endif %}">

@@ -137,16 +137,11 @@ The job market in tech was tough when I came in, and it’s worse now. I really 
 
    I know that some people are putting their resume and the job posting into an LLM. They’ll ask the LLM to reframe their resume so that they are a good fit for the role. Again, I didn’t do this so can’t speak to its effectiveness, but if you do decide to try it, double and triple check the modified resume to make sure the model didn’t make things up.
 
-<div style="display: flex; gap: 1.5rem; align-items: flex-start; flex-wrap: wrap; margin: 1rem 0;">
-  <div style="flex: 1 1 360px; min-width: 0;" markdown="1">
 4. **Practice interview questions.**
 
+<img src="{{ '/assets/images/blog/leaving_academia/mirror_frog.jpg' | relative_url }}" alt="Frog practicing interview questions" style="float: right; width: 220px; max-width: 45%; margin: 0.25rem 0 1rem 1.25rem; border-radius: 4px;">
+
    You are an expert on yourself and your experience. However, when you’re put on the spot sometimes it’s difficult to make a connection between the question and your experience. Take time to go over common interview questions, and how you might draw on your experience to answer them. This really helped me. I remember some interviews where they asked about something specific like a how I've moved beyond a problem I was unable to make progress on, and I could not think of a single experience I’ve had in my entire life. Afterwards, like 300 different examples popped into my head. When I practiced talking about those examples, I was ready to sound like a competent normal person the next time I was asked about it.
-  </div>
-  <div style="flex: 0 0 220px;">
-    <img src="{{ '/assets/images/blog/leaving_academia/mirror_frog.jpg' | relative_url }}" alt="Frog practicing interview questions" style="width: 100%; height: auto; border-radius: 4px;">
-  </div>
-</div>
 
 5. **Honestly, use flash cards.**
 

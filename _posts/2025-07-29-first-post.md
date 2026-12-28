@@ -43,7 +43,7 @@ html, body {
   }
 
   .post-container {
-    max-width: 680px;
+    max-width: 820px;
     margin: 0 auto;
     padding: 3rem 1.25rem 4rem;
     text-align: center;

@@ -25,6 +25,24 @@ date: 2025-07-09
     font-size: 0.9375rem; /* ~15px */
     color: #374151;
     line-height: 1.65;
+    .post-wrap-img {
+    float: right;
+    width: 300px;
+    max-width: 45%;
+    margin: 0.25rem 0 1rem 1.25rem;
+    border-radius: 4px;
+    height: auto;
+  }
+
+  @media (max-width: 600px) {
+    .post-wrap-img {
+      float: none;
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      margin: 0 0 1rem 0;
+    }
+  }
   }
 
 html, body {
@@ -139,9 +157,10 @@ The job market in tech was tough when I came in, and it’s worse now. I really 
 
 4. **Practice interview questions.**
 
-<img src="{{ '/assets/images/blog/leaving_academia/mirror_frog.jpg' | relative_url }}" alt="Frog practicing interview questions" style="float: right; width: 220px; max-width: 45%; margin: 0.25rem 0 1rem 1.25rem; border-radius: 4px;">
+   <p><img src="{{ '/assets/images/blog/leaving_academia/mirror_frog.jpg' | relative_url }}" alt="Frog practicing interview questions" class="post-wrap-img">You are an expert on yourself and your experience. However, when you’re put on the spot sometimes it’s difficult to make a connection between the question and your experience. Take time to go over common interview questions, and how you might draw on your experience to answer them. This really helped me. I remember some interviews where they asked about something specific like a how I've moved beyond a problem I was unable to make progress on, and I could not think of a single experience I’ve had in my entire life. Afterwards, like 300 different examples popped into my head. When I practiced talking about those examples, I was ready to sound like a competent normal person the next time I was asked about it.</p>
 
-   You are an expert on yourself and your experience. However, when you’re put on the spot sometimes it’s difficult to make a connection between the question and your experience. Take time to go over common interview questions, and how you might draw on your experience to answer them. This really helped me. I remember some interviews where they asked about something specific like a how I've moved beyond a problem I was unable to make progress on, and I could not think of a single experience I’ve had in my entire life. Afterwards, like 300 different examples popped into my head. When I practiced talking about those examples, I was ready to sound like a competent normal person the next time I was asked about it.
+   <div style="clear: both;"></div>
+
 
 5. **Honestly, use flash cards.**
 

@@ -4,16 +4,39 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <style>
+    header .container {
+      display: flex;
+      justify-content: center;
+      padding: 1.25rem 1rem;
+    }
+
+    header .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.25rem;
+      font-family: "Lora", Georgia, serif;
+      font-size: 0.9rem;
+    }
+
+    header .nav-links a {
+      text-decoration: none;
+    }
+  </style>
 </head>
-<body>
+<body class="{% if page.url == '/' %}home-page{% endif %}">
   <header>
-    <nav class="container">
+    <nav class="container" aria-label="Primary navigation">
       <div class="nav-links">
-        <a href="{{ '/' | relative_url }}">home</a>
-        <a href="{{ '/about/' | relative_url }}">about</a>
-        <a href="{{ '/blog/' | relative_url }}">blog</a>
-        <a href="{{ '/library/' | relative_url }}">library</a>
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/about/' | relative_url }}">About</a>
+        <a href="{{ '/blog/' | relative_url }}">Blog</a>
+        <a href="{{ '/library/' | relative_url }}">Library</a>
       </div>
     </nav>
   </header>

@@ -54,7 +54,7 @@ title: Home
   .hero-nav a {
     color: #374151;
     text-decoration: none;
-    font-size: 0.5rem;
+    font-size: 0.875rem;
   }
 
   .hero-nav a:hover {
@@ -65,7 +65,7 @@ title: Home
 </style>
 
 <div class="hero-center">
-  <p class="hero-tagline" style="font-size: 0.8 rem;">ocean conservation   //   former astrophysicist</p>
+  <p class="hero-tagline" style="font-size: 0.6 rem;">ocean conservation   //   former astrophysicist</p>
   <nav class="hero-nav" aria-label="Home navigation">
     <a href="{{ '/about/' | relative_url }}">about</a>
     <a href="{{ '/blog/' | relative_url }}">blog</a>

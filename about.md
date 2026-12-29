@@ -173,7 +173,7 @@ permalink: /about/
 
 Hi, I'm Anna! 
 
-I live in the wild mountains and temperate rainforests of British Columbia (in a condo). I like to be outside when it isn't raining, and also when it is. In the summer I hike, in the winter I snowboard, and year-round I surf.
+I live in the wild mountains and temperate rainforests of British Columbia. I like to be outside when it isn't raining, and also when it is. In the summer I hike, in the winter I snowboard, and year-round I surf.
 
 Today I work in ocean conservation, but my research background is in astrophysics.
 

@@ -166,9 +166,9 @@ permalink: /about/
 
 <p class="post-tagline">{{ page.tagline }}</p>
 
-<figure class="post-wrap-figure">
+<figure class="post-wrap-figure post-wrap-figure--left">
   <img src="{{ '/assets/images/about/profile_photo.jpg' | relative_url }}" alt="Portrait photo">
-  <figcaption>best regards from sunny Glencoe!</figcaption>
+  <figcaption>Best regards from sunny Glencoe!</figcaption>
 </figure>
 
 Hi, I'm Anna! 

@@ -18,8 +18,8 @@ permalink: /about/
     min-height: 100vh;
     background-color: #ffffff;
     background-image:
-     linear-gradient(180deg, rgba(255, 255, 255, 0.70) 0%, rgba(255, 255, 255, 0.76) 100%),
-      url("{{ '/assets/images/heather_2.jpg' | relative_url }}");
+     linear-gradient(180deg, rgba(255, 255, 255, 0.80) 0%, rgba(255, 255, 255, 0.86) 100%),
+      url("{{ '/assets/images/heather_1.jpg' | relative_url }}");
     background-size: cover;
     background-position: center;
     background-attachment: scroll;

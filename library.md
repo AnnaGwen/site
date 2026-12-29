@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Library"
-tagline: "Books, papers, and corners of the internet I keep coming back to."
+tagline: "A running collection of stuff I've read, watched, or bookmarked and thought were worth sharing."
 permalink: /library/
 ---
 
@@ -117,14 +117,13 @@ permalink: /library/
 
 <p class="post-tagline">{{ page.tagline }}</p>
 
-A running collection of things I've read, watched, or bookmarked and thought were worth sharing.
 
 ## Currently Reading
 
 <ul class="library-list">
   <li class="library-item">
-    <span class="library-title">Book Title</span> <span class="library-meta">— Author Name</span>
-    <p class="library-note">Short note or one-liner about why you picked it up.</p>
+    <span class="library-title">Moi qui n'ai connu les hommes</span> <span class="library-meta">— Jacqueline Harpman</span>
+  <!--  <p class="library-note">Short note or one-liner about why you picked it up.</p> -->
   </li>
 </ul>
 
@@ -132,7 +131,7 @@ A running collection of things I've read, watched, or bookmarked and thought wer
 
 <ul class="library-list">
   <li class="library-item">
-    <a class="library-title" href="https://example.com" target="_blank" rel="noopener">Book Title</a> <span class="library-meta">— Author Name (Year)</span>
+    <a class="library-title" href="https://example.com" target="_blank" rel="noopener">Tous les hommes sont mortels</a> <span class="library-meta">— Simone de Beauvoir (1946)</span>
     <p class="library-note">Optional quick thought or takeaway.</p>
   </li>
   <li class="library-item">

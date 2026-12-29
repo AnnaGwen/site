@@ -167,7 +167,7 @@ permalink: /about/
 <p class="post-tagline">{{ page.tagline }}</p>
 
 <figure class="post-wrap-figure post-wrap-figure--left">
-  <img src="{{ '/assets/images/about/profile_photo.jpg' | relative_url }}" alt="Portrait photo">
+  <img src="{{ '/assets/images/profile_photo.jpg' | relative_url }}" alt="Portrait photo">
   <figcaption>Best regards from sunny Glencoe!</figcaption>
 </figure>
 

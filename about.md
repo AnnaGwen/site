@@ -19,7 +19,7 @@ permalink: /about/
     background-color: #ffffff;
     background-image:
       linear-gradient(180deg, rgba(255, 255, 255, 0.80) 0%, rgba(255, 255, 255, 0.92) 100%),
-      url("{{ '/assets/images/heather_1.jpg' | relative_url }}");
+      url("{{ '/assets/images/heather_2.jpg' | relative_url }}");
     background-size: cover;
     background-position: center;
     background-attachment: scroll;
@@ -175,7 +175,7 @@ Hi, I'm Anna!
 
 I live in the wild mountains and temperate rainforests of British Columbia (in a condo). I like to be outside when it isn't raining, and also when it is. In the summer I hike, in the winter I snowboard, and year-round I surf.
 
-Today I work in ocean conservation, but my research background is in astrophysics. I write about both, and also other things.
+Today I work in ocean conservation, but my research background is in astrophysics.
 
 <div style="clear: both;"></div>
 

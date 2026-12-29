@@ -90,7 +90,7 @@ permalink: /blog/
 
 <div class="blog-header">
   <h1>{{ page.title }}</h1>
-  <p class="blog-intro">Notes, essays, and updates.</p>
+  <p class="blog-intro">Some little notes, essays, etc.</p>
 </div>
 
 <div class="post-list">

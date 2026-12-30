@@ -180,10 +180,5 @@ Today I work in ocean conservation, but my research background is in astrophysic
 <div style="clear: both;"></div>
 
 
-## Links & Contact
-
-* [LinkedIn](www.linkedin.com/in/annaghughes)
-* [Bluesky](https://bsky.app/profile/annaghughes.bsky.social)
-* [Email](mailto:anna@annagwenhughes.com)
 
 </div>

@@ -122,7 +122,7 @@ permalink: /library/
 
 <ul class="library-list">
   <li class="library-item">
-    <span class="library-title">whistler</span> <span class="library-meta">— Ann Patchett (2026)</span>
+    <span class="library-title">Whistler</span> <span class="library-meta">— Ann Patchett (2026)</span>
   <!--  <p class="library-note">Short note or one-liner about why you picked it up.</p> -->
   </li>
 </ul>
@@ -137,29 +137,24 @@ permalink: /library/
   </li>
   <li class="library-item">
     <span class="library-title">Small Game</span> <span class="library-meta">— Blair Braverman (2022)</span>
-  </li>
 
   </li>
   <li class="library-item">
     <span class="library-title">Into the Wild</span> <span class="library-meta">— Jon Krakauer (1996)</span>
   </li>
 
-  </li>
   <li class="library-item">
     <span class="library-title">Moi qui n'ai connu les hommes (I Who Have Never Known Men) </span> <span class="library-meta">— Jacqueline Harpman (1995)</span>
   </li>
 
-  </li>
   <li class="library-item">
     <span class="library-title">Rebecca</span> <span class="library-meta">— Daphne du Maurier (1938)</span>
   </li>
 
-  </li>
   <li class="library-item">
     <span class="library-title">My Brilliant Friend</span> <span class="library-meta">— Elena Ferrante (2011)</span>
   </li>
 
-  </li>
   <li class="library-item">
     <span class="library-title">Yesteryear</span> <span class="library-meta">— Caro Claire Burke (2026)</span>
   </li>

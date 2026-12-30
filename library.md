@@ -122,7 +122,7 @@ permalink: /library/
 
 <ul class="library-list">
   <li class="library-item">
-    <span class="library-title">Moi qui n'ai connu les hommes</span> <span class="library-meta">— Jacqueline Harpman</span>
+    <span class="library-title">whistler</span> <span class="library-meta">— Ann Patchett (2026)</span>
   <!--  <p class="library-note">Short note or one-liner about why you picked it up.</p> -->
   </li>
 </ul>
@@ -132,19 +132,48 @@ permalink: /library/
 <ul class="library-list">
   <li class="library-item">
     <a class="library-title" href="https://example.com" target="_blank" rel="noopener">Tous les hommes sont mortels</a> <span class="library-meta">— Simone de Beauvoir (1946)</span>
-    <p class="library-note">Optional quick thought or takeaway.</p>
+    <p class="library-note">I read this book early in the year (2026), but it stuck with me so much I'm ordering it first. It asks the question about what it means to be human, and where immortality would lead a person.</p>
+
   </li>
   <li class="library-item">
-    <span class="library-title">Another Book</span> <span class="library-meta">— Author Name (Year)</span>
+    <span class="library-title">Small Game</span> <span class="library-meta">— Blair Braverman (2022)</span>
   </li>
+
+  </li>
+  <li class="library-item">
+    <span class="library-title">Into the Wild</span> <span class="library-meta">— Jon Krakauer (1996)</span>
+  </li>
+
+  </li>
+  <li class="library-item">
+    <span class="library-title">Moi qui n'ai connu les hommes (I Who Have Never Known Men) </span> <span class="library-meta">— Jacqueline Harpman (1995)</span>
+  </li>
+
+  </li>
+  <li class="library-item">
+    <span class="library-title">Rebecca</span> <span class="library-meta">— Daphne du Maurier (1938)</span>
+  </li>
+
+  </li>
+  <li class="library-item">
+    <span class="library-title">My Brilliant Friend</span> <span class="library-meta">— Elena Ferrante (2011)</span>
+  </li>
+
+  </li>
+  <li class="library-item">
+    <span class="library-title">Yesteryear</span> <span class="library-meta">— Caro Claire Burke (2026)</span>
+  </li>
+
 </ul>
 
 ## Essays & Papers
 
 <ul class="library-list">
   <li class="library-item">
-    <a class="library-title" href="https://example.com" target="_blank" rel="noopener">Article or Paper Title</a> <span class="library-meta">— Publication / Author (Year)</span>
+    <a class="library-title" href="https://www.bloomberg.com/graphics/2026-opinion-finland-is-ready-russia-arctic/" target="_blank" rel="noopener">Finland Is Ready for Russia. Is Anyone Else?</a> <span class="library-meta">— Bloomberg / Liam Denning (2026)</span>
+    <!--
     <p class="library-note">Optional quick thought.</p>
+    -->
   </li>
 </ul>
 
